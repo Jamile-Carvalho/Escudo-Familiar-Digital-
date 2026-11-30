@@ -1,0 +1,10 @@
+{
+  "description": "Exiba produtos em cartões interativos que se inclinam em 3D com o movimento do cursor, criando uma experiência de compra mais envolvente.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
